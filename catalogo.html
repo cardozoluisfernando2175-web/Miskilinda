@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <title>Catálogo</title>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="cheto">
+            <h1>MISKILINDA</h1>
+        </a>
+        <nav>
+            <a href="index.html">INICIO</a>
+            <a href="catalogo.html">CATÁLOGO</a>
+            <a href="horarios.html">HORARIOS</a>
+            <a href="nosotros.html">NOSOTROS</a>
+        </nav>
+    </header>
+
+    <main class="content-catalogo">
+        <h3>LOS MEJORES POSTRES PARA TUS ACONTECIMIENTOS ESPECIALES</h3>
+        <div class="catalogo">
+            <div class="catalogo-grid">
+                <div class="casilla" data-modal="modal1" tabindex="0">
+                    <img src="pastelito.png" alt="Hot cake" class="imagen">
+                    <div class="texto-cheto">
+                        <p>7 Bs</p>
+                        <p>HOT CAKE</p>
+                    </div>
+                </div>
+                <div class="casilla" data-modal="modal2" tabindex="0">
+                    <img src="torta.png" alt="Pastel de bodas" class="imagen">
+                    <div class="texto-cheto">
+                        <p>500 Bs</p>
+                        <p>PASTEL DE BODAS</p>
+                    </div>
+                </div>
+                <div class="casilla" data-modal="modal3" tabindex="0">
+                    <img src="donitas.png" alt="Dona" class="imagen">
+                    <div class="texto-cheto">
+                        <p>5 Bs</p>
+                        <p>DONA</p>
+                    </div>
+                </div>
+                <div class="casilla" data-modal="modal4" tabindex="0">
+                    <img src="pancitos.png" alt="Pan francés" class="imagen">
+                    <div class="texto-cheto">
+                        <p>2 Bs</p>
+                        <p>PAN FRANCÉS</p>
+                    </div>
+                </div>
+                <div class="casilla" data-modal="modal5" tabindex="0">
+                    <img src="cup-cake.png" alt="Cupcake" class="imagen">
+                    <div class="texto-cheto">
+                        <p>7 Bs</p>
+                        <p>CUPCAKE</p>
+                    </div>
+                </div>
+                <div class="casilla" data-modal="modal6" tabindex="0">
+                    <img src="pye.png" alt="Pye" class="imagen">
+                    <div class="texto-cheto">
+                        <p>30 Bs</p>
+                        <p>PYE</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2025 Miskilinda Repostería
+    </footer>
+
+    <!-- Modales -->
+    <div id="modal1" class="modal">
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-content" role="dialog" aria-labelledby="modal1-title">
+            <button class="modal-close" aria-label="Cerrar">&times;</button>
+            <h2 id="modal1-title">Hot Cake</h2>
+            <p>Delicioso hot cake esponjoso, servido con mantequilla y miel artesanal.</p>
+            <p><strong>Precio por unidad:</strong> 7 Bs</p>
+            <p><strong>Precio por docena:</strong> 80 Bs</p>
+            <p><strong>Ingredientes:</strong> Harina, huevo, leche, mantequilla, miel local.</p>
+            <img src="pastelito.png" alt="Hot cake" class="modal-img">
+            <div class="maldito-boton">
+                <button 
+                    class="btn whatsapp-btn"
+                    data-producto="Hot Cake"
+                    data-precio="7 Bs">
+                    Pedir ahora
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-content" role="dialog" aria-labelledby="modal2-title">
+            <button class="modal-close" aria-label="Cerrar">&times;</button>
+            <h2 id="modal2-title">Pastel de Bodas</h2>
+            <p>Elegante pastel de tres pisos, decorado a mano con flores comestibles y fondant premium.</p>
+            <p><strong>Precio:</strong> Desde 500 Bs (según tamaño y decoración)</p>
+            <p><strong>Incluye:</strong> Degustación previa, entrega a domicilio, soporte de montaje.</p>
+            <img src="torta.png" alt="Pastel de bodas" class="modal-img">
+            <div class="maldito-boton">
+                <button class="btn">Pedir ahora</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-content" role="dialog" aria-labelledby="modal3-title">
+            <button class="modal-close" aria-label="Cerrar">&times;</button>
+            <h2 id="modal3-title">Donas</h2>
+            <p>Deliciosas donas fritas con cobertura de chocolate amargo y decoración a gusto del cliente.</p>
+            <p><strong>Precio por unidad:</strong> 5 Bs</p>
+            <p><strong>Precio por docena:</strong> 55 Bs</p>
+            <img src="donitas.png" alt="Donas" class="modal-img">
+            <div class="maldito-boton">
+                <button class="btn">Pedir ahora</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-content" role="dialog" aria-labelledby="modal4-title">
+            <button class="modal-close" aria-label="Cerrar">&times;</button>
+            <h2 id="modal4-title">Pan Francés</h2>
+            <p>Delicioso pan francés ideal para desayuno o combinación con otras delicias.</p>
+            <p><strong>Precio por unidad:</strong> 3 Bs</p>
+            <p><strong>Precio por docena:</strong> 33 Bs</p>
+            <img src="pancitos.png" alt="Pan francés" class="modal-img">
+            <div class="maldito-boton">
+                <button class="btn">Pedir ahora</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal5" class="modal">
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-content" role="dialog" aria-labelledby="modal5-title">
+            <button class="modal-close" aria-label="Cerrar">&times;</button>
+            <h2 id="modal5-title">Cupcake</h2>
+            <p>Deliciosos cupcakes perfectos para compartir en familia con un buen refresco.</p>
+            <p><strong>Precio por unidad:</strong> 7 Bs</p>
+            <p><strong>Precio por docena:</strong> 80 Bs</p>
+            <img src="cup-cake.png" alt="Cupcake" class="modal-img">
+            <div class="maldito-boton">
+                <button class="btn">Pedir ahora</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal6" class="modal">
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-content" role="dialog" aria-labelledby="modal6-title">
+            <button class="modal-close" aria-label="Cerrar">&times;</button>
+            <h2 id="modal6-title">Pye</h2>
+            <p>Delicioso pye perfecto para compartir en familia con un buen refresco.</p>
+            <p><strong>Precio por unidad:</strong> 30 Bs</p>
+            <p><strong>Precio por docena:</strong> 350 Bs</p>
+            <img src="pye.png" alt="Pye" class="modal-img">
+            <div class="maldito-boton">
+                <button class="btn">Pedir ahora</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
